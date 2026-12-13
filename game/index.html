@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — a turn-based tactics campaign</title>
+<meta name="description" content="Five heroes, three maps, one ember cult. A complete turn-based tactics game: terrain cover, combat forecasts, enemy AI, burning, healing and a boss at the gate.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #120d08;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  #stage {
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    display: block;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"
+  aria-label="Emberfall Tactics game board"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
